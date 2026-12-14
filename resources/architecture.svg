@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700" role="img" aria-label="复习排程器架构图">
+<rect width="100%" height="100%" fill="#F4F6FB"/>
+<circle cx="96" cy="58" r="6" fill="#2455E8"/>
+<text x="114" y="64" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700" fill="#141922">期末不挂科 · 复习排程器</text>
+<text x="114" y="94" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#6C7789">单文件零依赖 · 计算全在浏览器完成 · 数据只留本机</text>
+<text x="90" y="146" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#556079">输入层</text>
+<rect x="90" y="164" width="340" height="76" rx="12" fill="#EDF2FF" stroke="#C9D8FF"/>
+<text x="108" y="194" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">科目清单</text>
+<text x="108" y="218" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">名称 · 考试日期 · 章节数</text>
+<rect x="90" y="256" width="340" height="76" rx="12" fill="#EDF2FF" stroke="#C9D8FF"/>
+<text x="108" y="286" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">掌握度与学分</text>
+<text x="108" y="310" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">闭卷正确率 0–100% · 权重 2–5</text>
+<rect x="90" y="348" width="340" height="76" rx="12" fill="#EDF2FF" stroke="#C9D8FF"/>
+<text x="108" y="378" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">容量与强度</text>
+<text x="108" y="402" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">每天新学上限 · 0.6×/1×/1.5×</text>
+<text x="470" y="146" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#556079">计算层</text>
+<rect x="470" y="164" width="340" height="76" rx="12" fill="#F0F9F4" stroke="#BFE3D0"/>
+<text x="488" y="194" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">工作量模型</text>
+<text x="488" y="218" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">章节 × 掌握系数 × 学分权重</text>
+<rect x="470" y="256" width="340" height="76" rx="12" fill="#F0F9F4" stroke="#BFE3D0"/>
+<text x="488" y="286" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">日容量分配</text>
+<text x="488" y="310" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">按紧迫度归一化，0.25h 取整</text>
+<rect x="470" y="348" width="340" height="76" rx="12" fill="#F0F9F4" stroke="#BFE3D0"/>
+<text x="488" y="378" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">复习点插入</text>
+<text x="488" y="402" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">首学后 +1/+2/+4/+7 天</text>
+<rect x="470" y="440" width="340" height="76" rx="12" fill="#F0F9F4" stroke="#BFE3D0"/>
+<text x="488" y="470" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">任务表</text>
+<text x="488" y="494" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">日期 → 科目 → 章节 → 时长</text>
+<text x="850" y="146" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#556079">呈现层</text>
+<rect x="850" y="164" width="340" height="76" rx="12" fill="#FFF6EC" stroke="#F3DCC0"/>
+<text x="868" y="194" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">概览卡</text>
+<text x="868" y="218" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">合计 / 新学 / 复习 / 天数</text>
+<rect x="850" y="256" width="340" height="76" rx="12" fill="#FFF6EC" stroke="#F3DCC0"/>
+<text x="868" y="286" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">负载柱状图</text>
+<text x="868" y="310" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">柱高=任务量 · 颜色=科目</text>
+<rect x="850" y="348" width="340" height="76" rx="12" fill="#FFF6EC" stroke="#F3DCC0"/>
+<text x="868" y="378" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">分科进度</text>
+<text x="868" y="402" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">按小时统计已完成比例</text>
+<rect x="850" y="440" width="340" height="76" rx="12" fill="#FFF6EC" stroke="#F3DCC0"/>
+<text x="868" y="470" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="600" fill="#141922">按日清单</text>
+<text x="868" y="494" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">打勾即存，可打印</text>
+<line x1="438" y1="300" x2="452" y2="300" stroke="#9FB0CC" stroke-width="2"/>
+<path d="M452,300 l-9,-5 l0,10 z" fill="#9FB0CC"/>
+<line x1="818" y1="300" x2="832" y2="300" stroke="#9FB0CC" stroke-width="2"/>
+<path d="M832,300 l-9,-5 l0,10 z" fill="#9FB0CC"/>
+<rect x="90" y="592" width="1100" height="66" rx="12" fill="#FFFFFF" stroke="#E6EAF2"/>
+<text x="112" y="620" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" font-weight="600" fill="#141922">localStorage · finals-planner-v1</text>
+<text x="112" y="642" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#556079">输入 + 打卡状态一起持久化；重开页面按保存的日期重新计算，跨天自动刷新今天</text>
+<text x="1160" y="630" font-family="system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#2455E8" text-anchor="end">↔</text>
+</svg>
