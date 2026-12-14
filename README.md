@@ -54,12 +54,13 @@
 ├── index.html           # 完整应用（单文件）
 ├── README.md            # 本文件
 └── resources/
-    └── architecture.svg # 架构与数据流图
+    ├── architecture.svg # 架构与数据流图（源文件）
+    └── architecture.png # 架构图（PNG，详情页引用）
 ```
 
 ## 架构
 
-![architecture](resources/architecture.svg)
+![architecture](resources/architecture.png)
 
 三层、无后端：**输入层**（科目表单 / 容量与强度）→ **计算层**（工作量模型 → 日容量加权分配 → 复习点插入 → 任务表）→ **呈现层**（概览 / 负载图 / 分科进度 / 按日清单）；打卡状态与输入一起写回 `localStorage`，重开页面直接复算。
 
